@@ -1,0 +1,62 @@
+[
+  {
+    "id": 6,
+    "ts": "2026-06-17T04:49:02.938556+00:00",
+    "file": "download.jpg",
+    "disease": "Corn Northern Leaf Blight",
+    "crop": "Unknown",
+    "confidence": 100,
+    "severity": "high",
+    "is_leaf": true
+  },
+  {
+    "id": 5,
+    "ts": "2026-06-17T04:48:56.776877+00:00",
+    "file": "CSDIMG (1).jpg",
+    "disease": "Corn Northern Leaf Blight",
+    "crop": "Unknown",
+    "confidence": 100,
+    "severity": "high",
+    "is_leaf": true
+  },
+  {
+    "id": 4,
+    "ts": "2026-06-17T04:48:33.040261+00:00",
+    "file": "CSDIMG (1).jpg",
+    "disease": "Corn Northern Leaf Blight",
+    "crop": "Unknown",
+    "confidence": 100,
+    "severity": "high",
+    "is_leaf": true
+  },
+  {
+    "id": 3,
+    "ts": "2026-06-17T04:48:26.716263+00:00",
+    "file": "download.jpg",
+    "disease": "Corn Northern Leaf Blight",
+    "crop": "Unknown",
+    "confidence": 100,
+    "severity": "high",
+    "is_leaf": true
+  },
+  {
+    "id": 2,
+    "ts": "2026-06-17T04:47:54.755976+00:00",
+    "file": "download.jpg",
+    "disease": "Corn Northern Leaf Blight",
+    "crop": "Unknown",
+    "confidence": 100,
+    "severity": "high",
+    "is_leaf": true
+  },
+  {
+    "id": 1,
+    "ts": "2026-06-17T04:47:03.041278+00:00",
+    "file": "download.jpg",
+    "disease": "Corn Northern Leaf Blight",
+    "crop": "Unknown",
+    "confidence": 52,
+    "severity": "high",
+    "is_leaf": true
+  }
+]

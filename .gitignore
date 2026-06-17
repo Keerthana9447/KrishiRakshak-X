@@ -1,0 +1,9 @@
+venv/
+backend/venv/
+
+backend/datasets/
+backend/plantvillage-dataset.zip
+
+*.zip
+__pycache__/
+*.pyc
